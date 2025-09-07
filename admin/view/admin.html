@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar Menu -->
+                <div class="sidebar">
+            <div class="logo">
+                <h2>Admin Panel</h2>
+            </div>
+            <div class="menu-item active">
+                <i>📊</i> Dashboard
+            </div>
+            <div class="menu-item">
+                <i>📦</i> Sản phẩm
+            </div>
+            <div class="menu-item">
+                <i>👤</i> Khách hàng
+            </div>
+            <div class="menu-item">
+                <i>🛍</i> Đơn hàng
+            </div>
+            <div class="menu-item">
+                <i>📈</i> Thống kê
+            </div>
+            <div class="menu-item">
+                <i>⚙️</i> Cài đặt
+            </div>
+            <div class="menu-item">
+                <i>🚪</i> Đăng xuất
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <div class="header">
+                <h1>Quản lý sản phẩm</h1>
+                <div class="header-actions">
+                    <button class="btn btn-primary">+ Thêm sản phẩm</button>
+                    <button class="btn btn-primary">📤 Xuất Excel</button>
+                </div>
+            </div>
+
+            <!-- Product Table -->
+            <div class="table-container">
+                <div class="table-header">
+                    <h3>Danh sách sản phẩm</h3>
+                    <input type="text" class="search-box" placeholder="Tìm kiếm sản phẩm...">
+                </div>
+                
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Hình ảnh</th>
+                            <th>Tên sản phẩm</th>
+                            <th>Danh mục</th>
+                            <th>Giá</th>
+                            <th>Số lượng</th>
+                            <th>Trạng thái</th>
+                            <th>Ngày tạo</th>
+                            <th>Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#001</td>
+                            <td><img src="https://via.placeholder.com/50" alt="Product" class="product-img"></td>
+                            <td>iPhone 15 Pro Max</td>
+                            <td>Điện thoại</td>
+                            <td>29,990,000 ₫</td>
+                            <td>25</td>
+                            <td><span class="status active">Hoạt động</span></td>
+                            <td>15/12/2024</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn btn-sm btn-view">○</button>
+                                    <button class="btn btn-sm btn-edit">✎</button>
+                                    <button class="btn btn-sm btn-delete">✕</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#002</td>
+                            <td><img src="https://via.placeholder.com/50" alt="Product" class="product-img"></td>
+                            <td>Samsung Galaxy S24</td>
+                            <td>Điện thoại</td>
+                            <td>22,990,000 ₫</td>
+                            <td>18</td>
+                            <td><span class="status active">Hoạt động</span></td>
+                            <td>14/12/2024</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn btn-sm btn-view">○</button>
+                                    <button class="btn btn-sm btn-edit">✎</button>
+                                    <button class="btn btn-sm btn-delete">✕</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#003</td>
+                            <td><img src="https://via.placeholder.com/50" alt="Product" class="product-img"></td>
+                            <td>MacBook Pro M3</td>
+                            <td>Laptop</td>
+                            <td>45,990,000 ₫</td>
+                            <td>8</td>
+                            <td><span class="status active">Hoạt động</span></td>
+                            <td>13/12/2024</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn btn-sm btn-view">○</button>
+                                    <button class="btn btn-sm btn-edit">✎</button>
+                                    <button class="btn btn-sm btn-delete">✕</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#004</td>
+                            <td><img src="https://via.placeholder.com/50" alt="Product" class="product-img"></td>
+                            <td>iPad Air</td>
+                            <td>Tablet</td>
+                            <td>16,990,000 ₫</td>
+                            <td>0</td>
+                            <td><span class="status inactive">Hết hàng</span></td>
+                            <td>12/12/2024</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn btn-sm btn-view">○</button>
+                                    <button class="btn btn-sm btn-edit">✎</button>
+                                    <button class="btn btn-sm btn-delete">✕</button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#005</td>
+                            <td><img src="https://via.placeholder.com/50" alt="Product" class="product-img"></td>
+                            <td>AirPods Pro</td>
+                            <td>Phụ kiện</td>
+                            <td>6,990,000 ₫</td>
+                            <td>45</td>
+                            <td><span class="status active">Hoạt động</span></td>
+                            <td>11/12/2024</td>
+                            <td>
+                                <div class="action-buttons">
+                                    <button class="btn btn-sm btn-view">○</button>
+                                    <button class="btn btn-sm btn-edit">✎</button>
+                                    <button class="btn btn-sm btn-delete">✕</button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <button class="page-btn">« Trước</button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">Tiếp »</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Add some basic interactivity
+        document.querySelectorAll('.menu-item').forEach(item => {
+            item.addEventListener('click', function() {
+                document.querySelector('.menu-item.active').classList.remove('active');
+                this.classList.add('active');
+            });
+        });
+
+        document.querySelectorAll('.page-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                if (!this.textContent.includes('«') && !this.textContent.includes('»')) {
+                    document.querySelector('.page-btn.active').classList.remove('active');
+                    this.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
